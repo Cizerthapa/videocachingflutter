@@ -1,0 +1,31 @@
+name: video_cache_app
+description: "A new Flutter project."
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  fluttertoast: ^9.0.0
+  percent_indicator: ^4.2.5
+  path_provider: ^2.1.5
+  dio: ^5.9.0
+  line_icons: ^2.0.3
+  video_player: ^2.10.1
+  chewie: ^1.13.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
